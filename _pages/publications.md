@@ -11,7 +11,7 @@ More in [DBLP](https://dblp.org/pid/15/4777-1.html) and [Google Scholar](https:/
 
 2027
 ======
-Yuhui Zhou, Yanlin Wang, and **Tao Zhang**, "MindProbe: Routing-Dynamics Hallucination Detection in Mixture-of-Experts Language Models", *The Forty-First AAAI Conference on Artificial Intelligence (AAAI 2027)*, February 16-23, 2027, *Prof. of AAAI'27*, Accepted. 
+Yuhui Zhou, Yanlin Wang, and **Tao Zhang**, "MindProbe: Routing-Dynamics Hallucination Detection in Mixture-of-Experts Language Models", *The Forty-First AAAI Conference on Artificial Intelligence (AAAI'27)*, February 16-23, 2027, *Proc. of AAAI'27*, Accepted. 
 
 2026
 ======
@@ -19,7 +19,7 @@ Chuyue Wu, Mingyuan Zhang, Yinggang Ling, Pinjia He, Sijie Xu, Yao Li, and **Tao
 
 Kaiwen Ning, Jiachi Chen, Qingyuan Zhong, **Tao Zhang**, Yanlin Wang, Wei Li, Jingwen Zhang, Jianxing Yu, Yuming Feng, Weizhe Zhang, and Zibin Zheng, "MCGMark: An Encodable and Robust Online Watermark for Tracing LLM-Generated Malicious Code", *ACM Transactions on Software Engineering and Methodology (TOSEM)*, Accepted, 2026.  
 
-Zhengquan Li, Zhenhao Li, Sidong Feng, Cuiyun Gao, **Tao Zhang**, and Zishuo Ding, "Bridging User Feedback and System Diagnosis: Reproducing Mobile Performance Issues from Reviews", *The 35th ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA 2026)*, October 4-9, 2026, *Proc. of the ACM on Software Engineering*, Vol. 3, No. ISSTA, Article ISSTA098, pp. 2248-2271.
+Zhengquan Li, Zhenhao Li, Sidong Feng, Cuiyun Gao, **Tao Zhang**, and Zishuo Ding, "Bridging User Feedback and System Diagnosis: Reproducing Mobile Performance Issues from Reviews", *The 35th ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA'26)*, October 4-9, 2026, *Proc. of the ACM on Software Engineering*, Vol. 3, No. ISSTA, Article ISSTA098, pp. 2248-2271.
 
 Guocang Yang, Victor Junqiu Wei, Yinggang Ling, and **Tao Zhang**, "Text-to-SQL via Model Context Protocol: Structured Context Orchestration for Reliable Database Query Generation", *IEEE Transactions on Knowledge and Data Engineering (TKDE)*, Vol. 38, No. 10, pp. 7100-7113, October 2026.
 
@@ -39,9 +39,9 @@ Yao Li, Sen Fang, **Tao Zhang**, and Haipeng Cai, “Enhancing Android Malware D
 
 Shuo Yang, Jiachi Chen, Lei Xiao, Jinyuan Hu, Dan Lin, Jiajing Wu, **Tao Zhang**, and Zibin Zheng, "Who is Pulling the Strings: Unveiling Smart Contract State Manipulation Attacks Through State-Aware Dataflow Analysis", *IEEE Transactions on Software Engineering (TSE)*, Vol. 51, No. 10, pp. 2942-2956, October 2025. 
 
-Zexu Wang, Jiachi Chen, **Tao Zhang**, Yu Zhang, Weizhe Zhang, Yuming Feng, and Zibin Zheng, "Copy-and-Paste? Identifying EVM-Inequivalent Code Smells in Multi-chain Reuse Contracts", *The 34th ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA 2025)*, June 25-28, 2025, *Proc. of the ACM on Software Engineering*, Vol. 2, No. ISSTA, Article ISSTA046, pp. 1031-1053.
+Zexu Wang, Jiachi Chen, **Tao Zhang**, Yu Zhang, Weizhe Zhang, Yuming Feng, and Zibin Zheng, "Copy-and-Paste? Identifying EVM-Inequivalent Code Smells in Multi-chain Reuse Contracts", *The 34th ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA'25)*, June 25-28, 2025, *Proc. of the ACM on Software Engineering*, Vol. 2, No. ISSTA, Article ISSTA046, pp. 1031-1053.
 
-He Ye, Aidan Z.H. Yang, Chang Hu, Yanlin Wang, **Tao Zhang**, and Claire Le Goues, "AdverIntent-Agent: Adversarial Reasoning for Repair Based on Inferred Program Intent", *The 34th ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA 2025)*, June 25-28, 2025, *Proc. of the ACM on Software Engineering*, Vol. 2, No. ISSTA, Article ISSTA062, pp. 1398-1420.
+He Ye, Aidan Z.H. Yang, Chang Hu, Yanlin Wang, **Tao Zhang**, and Claire Le Goues, "AdverIntent-Agent: Adversarial Reasoning for Repair Based on Inferred Program Intent", *The 34th ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA'25)*, June 25-28, 2025, *Proc. of the ACM on Software Engineering*, Vol. 2, No. ISSTA, Article ISSTA062, pp. 1398-1420.
 
 Jiashuo Zhang, Jiachi Chen, Yiming Shen, **Tao Zhang**, Yanlin Wang, Ting Chen, Jianbo Gao, and Zhong Chen, "When Crypto Fails: Demystifying Cryptographic Defects in Ethereum Smart Contracts", *IEEE Transactions on Software Engineering (TSE)*, Vol. 51, No. 5, pp. 1381-1398, May 2025. 
 
@@ -51,7 +51,7 @@ Liu Wang, Haoyu Wang, **Tao Zhang**, Haitao Xu, Guozhu Meng, Peiming Gao, Chen W
 
 Yao Li, Dawei Yuan, **Tao Zhang**, Haipeng Cai, David Lo, Cuiyun Gao, Xiapu Luo, and He Jiang, “Meta-Learning for Multi-Family Android Malware Classification”, *ACM Transactions on Software Engineering and Methodology (TOSEM)*, Vol. 33, No. 7, Article No. 174, pp. 1-27, September 2024.
 
-Haoran Yang, Yu Nong, **Tao Zhang**, Xiapu Luo, and Haipeng Cai, "Learning to Detect and Localize Multilingual Bugs", *The 32nd ACM International Conference on the Foundations of Software Engineering (FSE 2024)*, July 15-19, 2024, *Proc. of the ACM on Software Engineering*, Vol. 1, No. FSE, Article 97, pp. 2190-2213.
+Haoran Yang, Yu Nong, **Tao Zhang**, Xiapu Luo, and Haipeng Cai, "Learning to Detect and Localize Multilingual Bugs", *The 32nd ACM International Conference on the Foundations of Software Engineering (FSE'24)*, July 15-19, 2024, *Proc. of the ACM on Software Engineering*, Vol. 1, No. FSE, Article 97, pp. 2190-2213.
 
 Guodong Fan, Shizhan Chen, Cuiyun Gao, Jianmao Xiao, **Tao Zhang**, and Zhiyong Feng, "Rapid: Zero-shot Domain Adaptation for Code Search with Pre-trained Models", *ACM Transactions on Software Engineering and Methodology (TOSEM)*, Vol. 33, No. 5, Article No. 128, pp. 1-35, June 2024.
 
