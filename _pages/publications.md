@@ -11,7 +11,7 @@ More in [DBLP](https://dblp.org/pid/15/4777-1.html) and [Google Scholar](https:/
 
 2027
 ======
-Yuhui Zhou, Yanlin Wang, and **Tao Zhang**, "MindProbe: Routing-Dynamics Hallucination Detection in Mixture-of-Experts Language Models", *The Forty-First AAAI Conference on Artificial Intelligence (AAAI'27)*, February 16-23, 2027, *Proc. of AAAI'27*, Accepted. 
+Yuhui Zhou, Yanlin Wang, and **Tao Zhang**, "MindProbe: Routing-Dynamics Hallucination Detection in Mixture-of-Experts Language Models", *The 41st AAAI Conference on Artificial Intelligence (AAAI'27)*, February 16-23, 2027, *Proc. of AAAI'27*, Accepted. 
 
 2026
 ======
