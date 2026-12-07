@@ -11,9 +11,6 @@ author_profile: true
 
 PhD Students
 ------
-- Zimeng Jia (MUST, 09/2026-Present)
-  - Research Interests: Software Performance Analysis
-
 - Chuyue Wu (MUST, 09/2025-Present)
   - Research Interests: Log Analysis and Program Repair
   - Publications (1st Author): 1\*TOSEM
@@ -29,6 +26,7 @@ Master Students
     
 - Yuhui Zhou (MUST, 01/2026-Present)
   - Research Interests: LLMs and Agents
+  - Publications (1st Author): 1\*AAAI
     
 
 Alumni
