@@ -10,9 +10,9 @@ Macau University of Science and Technology (09/2019-Present)
 
 **SE252** Software Project Management 
 
-**SE251** Software Engineering 
+**SE251** Software Engineering Practices  
 
-**SE250** Software Engineering Practices 
+**SE250** Software Engineering
 
 **SE480** Topics in Software Engineering 
 
