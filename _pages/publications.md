@@ -9,6 +9,10 @@ author_profile: true
 
 More in [DBLP](https://dblp.org/pid/15/4777-1.html) and [Google Scholar](https://scholar.google.com/citations?user=eMfANKoAAAAJ&hl=en)
 
+2027
+======
+Yuhui Zhou, Yanlin Wang, and **Tao Zhang**, "MindProbe: Routing-Dynamics Hallucination Detection in Mixture-of-Experts Language Models", *The Forty-First AAAI Conference on Artificial Intelligence (AAAI 2027)*, February 16-23, 2027, *Prof. of AAAI'27*, Accepted. 
+
 2026
 ======
 Chuyue Wu, Mingyuan Zhang, Yinggang Ling, Pinjia He, Sijie Xu, Yao Li, and **Tao Zhang**, "GHA-Agent: A Multi-Agent Framework for GitHub Actions Log Parsing", *ACM Transactions on Software Engineering and Methodology (TOSEM)*, Accepted, 2026.  
