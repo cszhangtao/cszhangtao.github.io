@@ -28,6 +28,7 @@ author_profile: true
 ======
 - General Co-Chair, 38th IEEE International Symposium on Software Reliability Engineering (ISSRE 2027)
 - Registration Chair, 35th ACM International Conference on the Foundations of Software Engineering (FSE 2027)
+- PC Member, 36th ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA 2027)
 - PC Member, Industry Track, 35th ACM International Conference on the Foundations of Software Engineering (FSE 2027)
 - PC Member, 49th International Conference on Software Engineering (ICSE 2027)
 - PC Member, 34th IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER 2027)
