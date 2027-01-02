@@ -12,7 +12,7 @@ author_profile: true
 - Associate Editor, Journal of Systems and Software (JSS), 2024-Present
 - Associate Editor, IEEE Transactions on Software Engineering (TSE), 2024-2026
 - Editorial Board Member, Empirical Software Engineering (EMSE), 2024-Present
-- Editorial Board Member, Science of Computer Programming (SCP), 2024-Present
+- Editorial Board Member, Science of Computer Programming (SCP), 2024-2026
 - Editorial Board Member, Journal of Systems and Software (JSS), 2022-2024
 - Steering Committee Member, IEEE International Symposium on Software Reliability Engineering (ISSRE), 2026-Present
 - Steering Committee Member, IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER), 2023-2026
